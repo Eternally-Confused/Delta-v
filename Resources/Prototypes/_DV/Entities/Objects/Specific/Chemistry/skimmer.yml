@@ -21,3 +21,6 @@
     fillBaseName: skimmer
     inHandsMaxFillLevels: 5
     inHandsFillBaseName: -fill-
+  - type: Solution
+    solution:
+      maxVol: 5
